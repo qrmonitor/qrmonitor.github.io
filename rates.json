@@ -1,0 +1,144 @@
+{
+  "schema_version": 2,
+  "fetched_at": "2026-12-05T07:41:09Z",
+  "sources": {
+    "exchangerate-api": {
+      "name": "ExchangeRate-API",
+      "url": "https://www.exchangerate-api.com"
+    },
+    "rapira": {
+      "name": "Rapira",
+      "url": "https://rapira.net"
+    }
+  },
+  "rates": {
+    "AMD": {
+      "rate": 359.947956,
+      "date": "2026-12-05",
+      "source": "exchangerate-api"
+    },
+    "ARS": {
+      "rate": 1619.0835,
+      "date": "2026-12-05",
+      "source": "exchangerate-api"
+    },
+    "BOB": {
+      "rate": 11.935461,
+      "date": "2026-12-05",
+      "source": "exchangerate-api"
+    },
+    "BRL": {
+      "rate": 5.679275,
+      "date": "2026-12-05",
+      "source": "exchangerate-api"
+    },
+    "COP": {
+      "rate": 3466.397837,
+      "date": "2026-12-05",
+      "source": "exchangerate-api"
+    },
+    "IDR": {
+      "rate": 18416.949445,
+      "date": "2026-12-05",
+      "source": "exchangerate-api"
+    },
+    "KES": {
+      "rate": 130.161716,
+      "date": "2026-12-05",
+      "source": "exchangerate-api"
+    },
+    "KGS": {
+      "rate": 87.448687,
+      "date": "2026-12-05",
+      "source": "exchangerate-api"
+    },
+    "KHR": {
+      "rate": 4081.348483,
+      "date": "2026-12-05",
+      "source": "exchangerate-api"
+    },
+    "KZT": {
+      "rate": 458.218757,
+      "date": "2026-12-05",
+      "source": "exchangerate-api"
+    },
+    "LAK": {
+      "rate": 22440.195169,
+      "date": "2026-12-05",
+      "source": "exchangerate-api"
+    },
+    "MNT": {
+      "rate": 3658.085403,
+      "date": "2026-12-05",
+      "source": "exchangerate-api"
+    },
+    "PEN": {
+      "rate": 3.478524,
+      "date": "2026-12-05",
+      "source": "exchangerate-api"
+    },
+    "PHP": {
+      "rate": 64.086106,
+      "date": "2026-12-05",
+      "source": "exchangerate-api"
+    },
+    "PYG": {
+      "rate": 6347.643611,
+      "date": "2026-12-05",
+      "source": "exchangerate-api"
+    },
+    "RUB": {
+      "rate": 87.32499999999999,
+      "date": "2026-12-05",
+      "source": "rapira"
+    },
+    "THB": {
+      "rate": 33.988899,
+      "date": "2026-12-05",
+      "source": "exchangerate-api"
+    },
+    "TZS": {
+      "rate": 2685.764264,
+      "date": "2026-12-05",
+      "source": "exchangerate-api"
+    },
+    "UGX": {
+      "rate": 4183.606758,
+      "date": "2026-12-05",
+      "source": "exchangerate-api"
+    },
+    "VND": {
+      "rate": 26075.123819,
+      "date": "2026-12-05",
+      "source": "exchangerate-api"
+    },
+    "ZAR": {
+      "rate": 17.40667,
+      "date": "2026-12-05",
+      "source": "exchangerate-api"
+    }
+  },
+  "countries": {
+    "AM": "AMD",
+    "AR": "ARS",
+    "BO": "BOB",
+    "BR": "BRL",
+    "CO": "COP",
+    "ID": "IDR",
+    "KE": "KES",
+    "KG": "KGS",
+    "KH": "KHR",
+    "KZ": "KZT",
+    "LA": "LAK",
+    "MN": "MNT",
+    "PE": "PEN",
+    "PH": "PHP",
+    "PY": "PYG",
+    "RU": "RUB",
+    "TH": "THB",
+    "TZ": "TZS",
+    "UG": "UGX",
+    "VN": "VND",
+    "ZA": "ZAR"
+  }
+}

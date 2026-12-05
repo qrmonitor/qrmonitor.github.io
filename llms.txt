@@ -1,0 +1,78 @@
+# scan2pay
+
+> Catalog of services that pay local QR codes with cryptocurrency abroad: countries, KYC, limits, fees, and dated sources.
+
+## Русский
+
+- [Оплата криптой по QR в России и за рубежом](https://scan2pay.one/ru/): Сравнение сервисов оплаты криптой по QR в России (СБП) и в 20 странах за рубежом: кто принимает паспорт РФ, KYC, лимиты и комиссии. У каждого факта источник и дата.
+- [Методика](https://scan2pay.one/ru/methodology/): Как scan2pay отбирает сервисы оплаты криптой по QR, откуда берёт данные, как часто их проверяет и где у каталога ограничения.
+
+### Страны
+
+- [Оплата криптой по QR в Аргентине](https://scan2pay.one/ru/argentina/): На 30 ноября 2026 г. в Аргентине по QR-кодам QR 3.0 можно платить криптовалютой через 3 сервиса: Antarctic Wallet, Bybit Pay — QR Pay и PGON Wallet.
+- [Оплата криптой по QR в Армении](https://scan2pay.one/ru/armenia/): На 30 ноября 2026 г. в Армении по QR-кодам ArcaQR можно платить криптовалютой через 1 сервис: Bybit Pay — QR Pay.
+- [Оплата криптой по QR в Боливии](https://scan2pay.one/ru/bolivia/): На 30 ноября 2026 г. в Боливии по QR-кодам $imple можно платить криптовалютой через 2 сервиса: Bybit Pay — QR Pay и PGON Wallet.
+- [Оплата криптой по QR в Бразилии](https://scan2pay.one/ru/brazil/): На 30 ноября 2026 г. в Бразилии по QR-кодам Pix можно платить криптовалютой через 3 сервиса: Antarctic Wallet, Bybit Pay — QR Pay и PGON Wallet.
+- [Оплата криптой по QR во Вьетнаме](https://scan2pay.one/ru/vietnam/): На 30 ноября 2026 г. во Вьетнаме по QR-кодам VietQR можно платить криптовалютой через 3 сервиса: Antarctic Wallet, Bybit Pay — QR Pay и PGON Wallet.
+- [Оплата криптой по QR в Индонезии](https://scan2pay.one/ru/indonesia/): На 30 ноября 2026 г. в Индонезии по QR-кодам QRIS можно платить криптовалютой через 1 сервис: PGON Wallet.
+- [Оплата криптой по QR в Казахстане](https://scan2pay.one/ru/kazakhstan/): На 30 ноября 2026 г. в Казахстане по QR-кодам Единый QR можно платить криптовалютой через 1 сервис: Antarctic Wallet.
+- [Оплата криптой по QR в Камбодже](https://scan2pay.one/ru/cambodia/): На 30 ноября 2026 г. в Камбодже по QR-кодам KHQR можно платить криптовалютой через 1 сервис: Antarctic Wallet.
+- [Оплата криптой по QR в Кении](https://scan2pay.one/ru/kenya/): На 30 ноября 2026 г. в Кении по QR-кодам KE-QR / M-Pesa можно платить криптовалютой через 1 сервис: PGON Wallet.
+- [Оплата криптой по QR в Киргизии](https://scan2pay.one/ru/kyrgyzstan/): На 30 ноября 2026 г. в Киргизии по QR-кодам ELQR можно платить криптовалютой через 1 сервис: Bybit Pay — QR Pay.
+- [Оплата криптой по QR в Колумбии](https://scan2pay.one/ru/colombia/): На 30 ноября 2026 г. в Колумбии по QR-кодам Bre-B можно платить криптовалютой через 2 сервиса: Bybit Pay — QR Pay и PGON Wallet.
+- [Оплата криптой по QR в Лаосе](https://scan2pay.one/ru/laos/): На 30 ноября 2026 г. в Лаосе по QR-кодам LAO QR можно платить криптовалютой через 1 сервис: Antarctic Wallet.
+- [Оплата криптой по QR в Монголии](https://scan2pay.one/ru/mongolia/): На 30 ноября 2026 г. в Монголии по QR-кодам QPay можно платить криптовалютой через 1 сервис: Antarctic Wallet.
+- [Оплата криптой по QR в Парагвае](https://scan2pay.one/ru/paraguay/): На 30 ноября 2026 г. в Парагвае по QR-кодам Bancard QR и SIP можно платить криптовалютой через 2 сервиса: Bybit Pay — QR Pay и PGON Wallet.
+- [Оплата криптой по QR в Перу](https://scan2pay.one/ru/peru/): На 30 ноября 2026 г. в Перу по QR-кодам Yape/Plin можно платить криптовалютой через 2 сервиса: Bybit Pay — QR Pay и PGON Wallet.
+- [Оплата криптой по QR в Таиланде](https://scan2pay.one/ru/thailand/): На 30 ноября 2026 г. в Таиланде по QR-кодам PromptPay можно платить криптовалютой через 3 сервиса: Antarctic Wallet, PGON Wallet и Валлет.
+- [Оплата криптой по QR в Танзании](https://scan2pay.one/ru/tanzania/): На 30 ноября 2026 г. в Танзании по QR-кодам TANQR можно платить криптовалютой через 1 сервис: PGON Wallet.
+- [Оплата криптой по QR в Уганде](https://scan2pay.one/ru/uganda/): На 30 ноября 2026 г. в Уганде по QR-кодам MTN QR можно платить криптовалютой через 1 сервис: PGON Wallet.
+- [Оплата криптой по QR на Филиппинах](https://scan2pay.one/ru/philippines/): На 30 ноября 2026 г. на Филиппинах по QR-кодам QR Ph можно платить криптовалютой через 3 сервиса: Antarctic Wallet, Bybit Pay — QR Pay и PGON Wallet.
+- [Оплата криптой по QR в ЮАР](https://scan2pay.one/ru/south-africa/): На 30 ноября 2026 г. в ЮАР по QR-кодам Scan to Pay можно платить криптовалютой через 2 сервиса: Bybit Pay — QR Pay и PGON Wallet.
+- [Оплата QR-кодов СБП с криптобаланса](https://scan2pay.one/ru/russia/): На 30 ноября 2026 г. в каталоге 8 сервисов, которые принимают криптовалюту на баланс и оплачивают QR-коды СБП в рублях: Antarctic Wallet, Cashinout.io, Matrimix, OneSix, PGON Wallet, QRypto Turtle Wallet, XWallet и Валлет. Сравнение носит информационный характер.
+
+### Сервисы
+
+- [Antarctic Wallet](https://scan2pay.one/ru/services/antarctic/): Antarctic Wallet — кошелёк в Telegram и приложение для iPhone и Android. Оплачивает QR-коды криптовалютой в России (СБП), Казахстане, Таиланде, Вьетнаме, на Филиппинах, в Камбодже, Лаосе, Монголии и Бразилии.
+- [Bybit Pay — QR Pay](https://scan2pay.one/ru/services/bybit/): Bybit Pay — платёжный раздел биржи Bybit: оплата местных QR-кодов криптовалютой со счёта Bybit в Бразилии, Аргентине, Колумбии, Перу, Боливии, Парагвае, Армении, Киргизии и ЮАР.
+- [Cashinout.io](https://scan2pay.one/ru/services/cashinout/): Cashinout — приложение и Telegram-бот для оплаты QR-кодов СБП в России криптовалютой: USDT, USDC, BTC, LTC, ETH, TON и другими монетами.
+- [Matrimix](https://scan2pay.one/ru/services/matrimix/): Matrimix — кошелёк в Telegram для оплаты QR-кодов СБП в России с рублёвого баланса, который пополняется обменом USDT, BTC и других монет. Документы не нужны.
+- [OneSix](https://scan2pay.one/ru/services/onesix/): OneSix — кошелёк в Telegram для оплаты QR-кодов СБП в России с баланса USDT, с выводом рублей на свою карту. Хранит также BTC, ETH, TRX, LTC и BNB.
+- [PGON Wallet](https://scan2pay.one/ru/services/pgon/): PGON Wallet — Telegram Mini App для оплаты QR-кодов криптовалютой в России (СБП) и в 14 странах Азии, Африки и Латинской Америки.
+- [QRypto Turtle Wallet](https://scan2pay.one/ru/services/qrypto-turtle/): QRypto Turtle — Telegram-бот для оплаты QR-кодов СБП в России с баланса USDT. Сумму списания и курс бот показывает до подтверждения, банковская квитанция приходит в чат.
+- [XWallet](https://scan2pay.one/ru/services/xwallet/): XWallet — кошелёк USDT (сеть TRC20) внутри Telegram: оплата QR-кодов СБП в России, вывод рублей на карту и по СБП, переводы по номеру телефона.
+- [Валлет](https://scan2pay.one/ru/services/vallet/): Валлет — кошелёк в Telegram и веб-приложение для оплаты QR-кодов в России (СБП) и Таиланде (PromptPay) с долларового баланса, который пополняется USDT. Там же переводы по Валлет ID, вывод на карту, ЖКХ, штрафы, eSIM и виртуальные карты.
+
+## English
+
+- [Pay by QR with crypto in Russia and abroad](https://scan2pay.one/en/): Compare services that pay QR codes with cryptocurrency in Russia (SBP) and in 20 countries abroad: KYC, limits and fees. Every fact has a source and a check date.
+- [Methodology](https://scan2pay.one/en/methodology/): How scan2pay selects services that pay QR codes with crypto, where the data comes from, how often it is checked and what the catalog cannot know.
+
+### Countries
+
+- [Paying QR codes with crypto in Argentina](https://scan2pay.one/en/argentina/): As of November 30, 2026, you can pay QR 3.0 QR codes in Argentina with cryptocurrency through 3 services: Antarctic Wallet, Bybit Pay — QR Pay, and PGON Wallet.
+- [Paying QR codes with crypto in Armenia](https://scan2pay.one/en/armenia/): As of November 30, 2026, you can pay ArcaQR QR codes in Armenia with cryptocurrency through 1 service: Bybit Pay — QR Pay.
+- [Paying QR codes with crypto in Bolivia](https://scan2pay.one/en/bolivia/): As of November 30, 2026, you can pay $imple QR codes in Bolivia with cryptocurrency through 2 services: Bybit Pay — QR Pay and PGON Wallet.
+- [Paying QR codes with crypto in Brazil](https://scan2pay.one/en/brazil/): As of November 30, 2026, you can pay Pix QR codes in Brazil with cryptocurrency through 3 services: Antarctic Wallet, Bybit Pay — QR Pay, and PGON Wallet.
+- [Paying QR codes with crypto in Cambodia](https://scan2pay.one/en/cambodia/): As of November 30, 2026, you can pay KHQR QR codes in Cambodia with cryptocurrency through 1 service: Antarctic Wallet.
+- [Paying QR codes with crypto in Colombia](https://scan2pay.one/en/colombia/): As of November 30, 2026, you can pay Bre-B QR codes in Colombia with cryptocurrency through 2 services: Bybit Pay — QR Pay and PGON Wallet.
+- [Paying QR codes with crypto in Indonesia](https://scan2pay.one/en/indonesia/): As of November 30, 2026, you can pay QRIS QR codes in Indonesia with cryptocurrency through 1 service: PGON Wallet.
+- [Paying QR codes with crypto in Kazakhstan](https://scan2pay.one/en/kazakhstan/): As of November 30, 2026, you can pay Unified QR QR codes in Kazakhstan with cryptocurrency through 1 service: Antarctic Wallet.
+- [Paying QR codes with crypto in Kenya](https://scan2pay.one/en/kenya/): As of November 30, 2026, you can pay KE-QR / M-Pesa QR codes in Kenya with cryptocurrency through 1 service: PGON Wallet.
+- [Paying QR codes with crypto in Kyrgyzstan](https://scan2pay.one/en/kyrgyzstan/): As of November 30, 2026, you can pay ELQR QR codes in Kyrgyzstan with cryptocurrency through 1 service: Bybit Pay — QR Pay.
+- [Paying QR codes with crypto in Laos](https://scan2pay.one/en/laos/): As of November 30, 2026, you can pay LAO QR QR codes in Laos with cryptocurrency through 1 service: Antarctic Wallet.
+- [Paying QR codes with crypto in Mongolia](https://scan2pay.one/en/mongolia/): As of November 30, 2026, you can pay QPay QR codes in Mongolia with cryptocurrency through 1 service: Antarctic Wallet.
+- [Paying QR codes with crypto in Paraguay](https://scan2pay.one/en/paraguay/): As of November 30, 2026, you can pay Bancard QR and SIP QR codes in Paraguay with cryptocurrency through 2 services: Bybit Pay — QR Pay and PGON Wallet.
+- [Paying QR codes with crypto in Peru](https://scan2pay.one/en/peru/): As of November 30, 2026, you can pay Yape/Plin QR codes in Peru with cryptocurrency through 2 services: Bybit Pay — QR Pay and PGON Wallet.
+- [Paying QR codes with crypto in the Philippines](https://scan2pay.one/en/philippines/): As of November 30, 2026, you can pay QR Ph QR codes in the Philippines with cryptocurrency through 3 services: Antarctic Wallet, Bybit Pay — QR Pay, and PGON Wallet.
+- [Paying QR codes with crypto in South Africa](https://scan2pay.one/en/south-africa/): As of November 30, 2026, you can pay Scan to Pay QR codes in South Africa with cryptocurrency through 2 services: Bybit Pay — QR Pay and PGON Wallet.
+- [Paying QR codes with crypto in Tanzania](https://scan2pay.one/en/tanzania/): As of November 30, 2026, you can pay TANQR QR codes in Tanzania with cryptocurrency through 1 service: PGON Wallet.
+- [Paying QR codes with crypto in Thailand](https://scan2pay.one/en/thailand/): As of November 30, 2026, you can pay PromptPay QR codes in Thailand with cryptocurrency through 2 services: Antarctic Wallet and PGON Wallet.
+- [Paying QR codes with crypto in Uganda](https://scan2pay.one/en/uganda/): As of November 30, 2026, you can pay MTN QR QR codes in Uganda with cryptocurrency through 1 service: PGON Wallet.
+- [Paying QR codes with crypto in Vietnam](https://scan2pay.one/en/vietnam/): As of November 30, 2026, you can pay VietQR QR codes in Vietnam with cryptocurrency through 3 services: Antarctic Wallet, Bybit Pay — QR Pay, and PGON Wallet.
+
+### Services
+
+- [Antarctic Wallet](https://scan2pay.one/en/services/antarctic/): Antarctic Wallet is a Telegram wallet and an iPhone and Android app. It pays QR codes with crypto in Russia (SBP), Kazakhstan, Thailand, Vietnam, the Philippines, Cambodia, Laos, Mongolia and Brazil.
+- [Bybit Pay — QR Pay](https://scan2pay.one/en/services/bybit/): Bybit Pay is the payments section of the Bybit exchange: it pays local QR codes with crypto from your Bybit account in Brazil, Argentina, Colombia, Peru, Bolivia, Paraguay, Armenia, Kyrgyzstan and South Africa.
+- [PGON Wallet](https://scan2pay.one/en/services/pgon/): PGON Wallet is a Telegram Mini App that pays QR codes with crypto in Russia (SBP) and in 14 countries across Asia, Africa and Latin America.
