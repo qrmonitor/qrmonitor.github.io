@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="200px" height="82px" viewBox="0 0 200 82" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>logo_colour copy 5</title>
+    <defs>
+        <linearGradient x1="46.0814894%" y1="46.6657892%" x2="0%" y2="50%" id="linearGradient-1">
+            <stop stop-color="color(display-p3 1.000 1.000 1.000)" stop-opacity="0.5" offset="0%"></stop>
+            <stop stop-color="color(display-p3 0.000 0.000 0.000)" stop-opacity="0.5" offset="100%"></stop>
+        </linearGradient>
+        <path d="M160.655145,48.7470989 C186.622674,48.7470989 199.460553,56.952433 199.460553,65.5896269 C199.460553,73.794961 189.832144,81.1365758 163.864615,81.1365758 C144.316026,81.1365758 121.266198,75.5223998 99.6752194,66.0214865 C118.056728,55.2249943 140.231247,48.7470989 160.655145,48.7470989 Z" id="path-2"></path>
+        <linearGradient x1="46.0814894%" y1="42.4966786%" x2="0%" y2="50%" id="linearGradient-3">
+            <stop stop-color="color(display-p3 1.000 1.000 1.000)" stop-opacity="0.5" offset="0%"></stop>
+            <stop stop-color="color(display-p3 0.000 0.000 0.000)" stop-opacity="0.5" offset="100%"></stop>
+        </linearGradient>
+        <path d="M151.927902,27.7863814 C175.488599,18.6096673 188.59757,21.998609 190.13545,30.3414975 C191.596435,38.2672417 184.167644,48.7612989 160.606946,57.938013 C142.870241,64.8463259 120.957192,67.5690709 99.6757311,66.0219704 C114.431179,49.0974834 133.397017,35.0040217 151.927902,27.7863814 Z" id="path-4"></path>
+        <linearGradient x1="46.0814894%" y1="23.5090196%" x2="0%" y2="50%" id="linearGradient-5">
+            <stop stop-color="color(display-p3 1.000 1.000 1.000)" stop-opacity="0.5" offset="0%"></stop>
+            <stop stop-color="color(display-p3 0.000 0.000 0.000)" stop-opacity="0.5" offset="100%"></stop>
+        </linearGradient>
+        <path d="M135.338304,15.7305283 C153.08195,0.66943242 164.706885,0.311953463 167.709826,7.77348616 C170.56262,14.8619422 166.536016,26.7886963 148.79237,41.8497921 C135.434793,53.1879204 117.732903,61.7067621 99.6765232,66.021785 C108.482956,46.033644 121.382627,27.576334 135.338304,15.7305283 Z" id="path-6"></path>
+        <linearGradient x1="48.3528046%" y1="18.3540157%" x2="28.9818689%" y2="50%" id="linearGradient-7">
+            <stop stop-color="color(display-p3 1.000 1.000 1.000)" stop-opacity="0.5" offset="0%"></stop>
+            <stop stop-color="color(display-p3 0.000 0.000 0.000)" stop-opacity="0.5" offset="100%"></stop>
+        </linearGradient>
+        <path d="M115.78059,15.7321178 C126.329937,-0.595561893 135.663495,-2.99249003 139.998391,2.98138697 C144.116542,8.65657013 143.889648,19.788449 133.340301,36.1161287 C125.398658,48.4077527 113.216949,59.0178416 99.6771973,66.0224004 C101.726093,46.9972584 107.483351,28.574113 115.78059,15.7321178 Z" id="path-8"></path>
+        <path d="M60.9799261,48.7470989 C86.9474544,48.7470989 99.7853336,56.952433 99.7853336,65.5896269 C99.7853336,73.794961 90.1569242,81.1365758 64.1893959,81.1365758 C44.6408071,81.1365758 21.5909786,75.5223998 0,66.0214865 C18.3815088,55.2249943 40.5560274,48.7470989 60.9799261,48.7470989 Z" id="path-9"></path>
+        <path d="M61.4010247,27.7863814 C84.9617221,18.6096673 98.0706928,21.998609 99.6085722,30.3414975 C101.069558,38.2672417 93.6407663,48.7612989 70.0800689,57.938013 C52.3433641,64.8463259 30.4303145,67.5690709 9.14885379,66.0219704 C23.9043015,49.0974834 42.8701392,35.0040217 61.4010247,27.7863814 Z" id="path-10"></path>
+        <path d="M66.578347,15.7305283 C84.3219933,0.66943242 95.9469275,0.311953463 98.949869,7.77348616 C101.802663,14.8619422 97.7760589,26.7886963 80.0324125,41.8497921 C66.6748361,53.1879204 48.972946,61.7067621 30.9165662,66.021785 C39.7229985,46.033644 52.6226701,27.576334 66.578347,15.7305283 Z" id="path-11"></path>
+        <path d="M73.0808757,15.7321178 C83.6302222,-0.595561893 92.9637805,-2.99249003 97.2986763,2.98138697 C101.416827,8.65657013 101.189933,19.788449 90.6405867,36.1161287 C82.6989439,48.4077527 70.517235,59.0178416 56.9774829,66.0224004 C59.0263781,46.9972584 64.7836369,28.574113 73.0808757,15.7321178 Z" id="path-12"></path>
+    </defs>
+    <g id="Logo" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g transform="translate(-80, -99)" id="Group-4">
+            <g transform="translate(30, 99)">
+                <g id="Group-16" transform="translate(0, -0)" fill-rule="nonzero">
+                    <g id="logo_colour-copy-5" transform="translate(50.3709, 0)">
+                        <path d="M84.0208412,9.17815615 C89.0018674,6.04627856 95.4610749,9.08002825 99.7304431,20.7322743 C103.999478,9.08002825 110.458686,6.04627856 115.439712,9.17815615 C120.646054,12.451704 123.756794,20.8492714 119.583055,35.5979298 C116.456876,46.6448483 109.247219,57.4430819 99.8188828,65.8966784 L99.7852365,66.025068 C99.7668437,66.0086623 99.7484593,65.9922477 99.7300833,65.9758241 L99.6753165,66.025068 L99.6409419,65.8960255 C90.2129627,57.4425259 83.0035968,46.6445639 79.8774976,35.5979298 C75.7037585,20.8492714 78.8144987,12.451704 84.0208412,9.17815615 Z" id="cernter" fill="color(display-p3 0.118 0.251 0.686)"></path>
+                        <g id="red_R">
+                            <use fill="color(display-p3 0.863 0.149 0.149)" xlink:href="#path-2"></use>
+                            <use fill-opacity="0.1" fill="url(#linearGradient-1)" style="mix-blend-mode: multiply;" xlink:href="#path-2"></use>
+                        </g>
+                        <g id="blue_R">
+                            <use fill="color(display-p3 0.376 0.647 0.980)" xlink:href="#path-4"></use>
+                            <use fill-opacity="0.1" fill="url(#linearGradient-3)" style="mix-blend-mode: multiply;" xlink:href="#path-4"></use>
+                        </g>
+                        <g id="yellow_R">
+                            <use fill="color(display-p3 0.984 0.749 0.141)" xlink:href="#path-6"></use>
+                            <use fill-opacity="0.1" fill="url(#linearGradient-5)" style="mix-blend-mode: multiply;" xlink:href="#path-6"></use>
+                        </g>
+                        <g id="gren_R">
+                            <use fill="color(display-p3 0.086 0.639 0.290)" xlink:href="#path-8"></use>
+                            <use fill-opacity="0.1" fill="url(#linearGradient-7)" style="mix-blend-mode: multiply;" xlink:href="#path-8"></use>
+                        </g>
+                        <g id="red_L" transform="translate(49.8927, 64.9418) scale(-1, 1) translate(-49.8927, -64.9418)">
+                            <use fill="color(display-p3 0.863 0.149 0.149)" xlink:href="#path-9"></use>
+                            <use fill-opacity="0.1" fill="url(#linearGradient-1)" style="mix-blend-mode: multiply;" xlink:href="#path-9"></use>
+                        </g>
+                        <g id="blue_L" transform="translate(54.4668, 44.3762) scale(-1, 1) translate(-54.4668, -44.3762)">
+                            <use fill="color(display-p3 0.376 0.647 0.980)" xlink:href="#path-10"></use>
+                            <use fill-opacity="0.1" fill="url(#linearGradient-3)" style="mix-blend-mode: multiply;" xlink:href="#path-10"></use>
+                        </g>
+                        <g id="yellow_L" transform="translate(65.3503, 34.5172) scale(-1, 1) translate(-65.3503, -34.5172)">
+                            <use fill="color(display-p3 0.984 0.749 0.141)" xlink:href="#path-11"></use>
+                            <use fill-opacity="0.1" fill="url(#linearGradient-5)" style="mix-blend-mode: multiply;" xlink:href="#path-11"></use>
+                        </g>
+                        <g id="green_L" transform="translate(78.3804, 33.0112) scale(-1, 1) translate(-78.3804, -33.0112)">
+                            <use fill="color(display-p3 0.086 0.639 0.290)" xlink:href="#path-12"></use>
+                            <use fill-opacity="0.1" fill="url(#linearGradient-7)" style="mix-blend-mode: multiply;" xlink:href="#path-12"></use>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>
